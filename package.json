@@ -1,0 +1,14 @@
+{
+  "name": "knowledge-assistant-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Knowledge Assistant research workspace. React application lives in my-app/.",
+  "scripts": {
+    "setup": "npm --prefix my-app ci",
+    "dev": "npm --prefix my-app run dev",
+    "build": "npm --prefix my-app run build",
+    "lint": "npm --prefix my-app run lint",
+    "test": "npm --prefix my-app test",
+    "preview": "npm --prefix my-app run preview"
+  }
+}
